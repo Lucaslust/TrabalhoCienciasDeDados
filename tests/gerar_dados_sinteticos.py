@@ -1,6 +1,6 @@
 """
 Gera um arquivo SINTÉTICO com o mesmo esquema do MICRODADOS_IDD_2023_LGPD.txt.
-Serve apenas para testar se o código roda de ponta a ponta. NÃO usar no relatório
+Serve apenas para testar se o código roda de ponta a ponta. NÃO usar no relatório.
 """
 import sys
 import numpy as np
