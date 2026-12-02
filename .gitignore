@@ -39,3 +39,6 @@ Thumbs.db
 
 # Dados brutos do INEP (21 MB) - baixar conforme o README
 Microdados_idd_2023/2.DADOS/
+
+# Cache das previsões da Sprint 4 (regenerado pelo script)
+outputs/sprint4/cache/
