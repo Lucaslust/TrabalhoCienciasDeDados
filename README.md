@@ -103,7 +103,7 @@ As saídas vão para `outputs/sprint4/`. As previsões de cada modelo ficam em c
 
 - Lucas Lustosa
 - Yan Lemos
-- Francisco Ricardo
+- Francisco Ricardo Teles Cavalcante Filho
 - Luis Eduardo
 
 ## Objetivos de Desenvolvimento Sustentável
